@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+body { @apply bg-gray-50 text-gray-900; }
+.card { @apply bg-white rounded-2xl shadow-sm border border-gray-200; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-medium border border-gray-300 bg-white hover:bg-gray-50; }
+.btn-primary { @apply border-transparent bg-black text-white hover:bg-gray-800; }
+.input { @apply w-full rounded-xl border border-gray-300 bg-white px-3 py-2 text-sm outline-none focus:ring-2 focus:ring-gray-300; }
+.badge { @apply inline-flex items-center rounded-full border border-gray-200 px-2 py-0.5 text-xs; }
+.table { @apply w-full text-sm; }
+.th { @apply text-left font-semibold text-gray-700 py-2; }
+.td { @apply py-2 border-t border-gray-100; }
